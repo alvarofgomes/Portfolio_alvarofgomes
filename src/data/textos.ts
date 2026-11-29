@@ -53,7 +53,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     exp_title: "Experiência Profissional",
     exp_sub: "Onde eu apliquei o que sei na prática.",
     exp_loc: "Recife, PE — Brasil",
-    exp_profile_role: "Desenvolvedor Full Stack",
+    exp_profile_role: "Desenvolvedor Back-end",
     cv_btn: "Visualizar Currículo",
     exp_now: "ATUAL",
     certs_kicker: "// aprendizado contínuo",
@@ -65,8 +65,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     typing_roles: [
       "Desenvolvedor Back-end",
       "Entusiasta de Java",
-      "Estudante de Spring Boot",
-      "Desenvolvedor Full Stack"
+      "Desenvolvedor Spring Boot"
     ]
   },
   en: {
@@ -91,7 +90,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     exp_title: "Professional Experience",
     exp_sub: "Where I've put what I know into practice.",
     exp_loc: "Recife, PE — Brazil",
-    exp_profile_role: "Full Stack Developer",
+    exp_profile_role: "Back-end Developer",
     cv_btn: "View Resume",
     exp_now: "CURRENT",
     certs_kicker: "// continuous learning",
@@ -103,8 +102,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     typing_roles: [
       "Back-end Developer",
       "Java Enthusiast",
-      "Spring Boot Learner",
-      "Full Stack Developer"
+      "Spring Boot Developer"
     ]
   }
 };
