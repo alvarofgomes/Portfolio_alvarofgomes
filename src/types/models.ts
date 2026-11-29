@@ -35,3 +35,11 @@ export interface Certificado {
   arquivo: string;
   categoria: Exclude<CategoriaKey, "todos">;
 }
+
+export interface Experiencia {
+  empresa: string;
+  cargo: Localized;
+  periodo: Localized;
+  atual: boolean;
+  bullets: Localized<string[]>;
+}

@@ -85,7 +85,7 @@ const { texto: role } = useTypingEffect(roles);
             <span class="line"><span class="t-comment">// perfil do desenvolvedor</span></span>
             <span class="line"><span class="t-kw">public class</span> <span class="t-fn">Developer</span> <span class="t-punc">{</span></span>
             <span class="line">&nbsp;&nbsp;<span class="t-kw">String</span> <span class="t-key">nome</span> <span class="t-punc">=</span> <span class="t-str">"Alvaro Gomes"</span><span class="t-punc">;</span></span>
-            <span class="line">&nbsp;&nbsp;<span class="t-kw">String</span> <span class="t-key">cargo</span> <span class="t-punc">=</span> <span class="t-str">"Full Stack Dev"</span><span class="t-punc">;</span></span>
+            <span class="line">&nbsp;&nbsp;<span class="t-kw">String</span> <span class="t-key">cargo</span> <span class="t-punc">=</span> <span class="t-str">"Back-end Dev"</span><span class="t-punc">;</span></span>
             <span class="line">&nbsp;&nbsp;<span class="t-kw">String</span> <span class="t-key">local</span> <span class="t-punc">=</span> <span class="t-str">"Recife, BR"</span><span class="t-punc">;</span></span>
             <span class="line">&nbsp;&nbsp;<span class="t-kw">String</span><span class="t-punc">[]</span> <span class="t-key">stack</span> <span class="t-punc">=</span> <span class="t-punc">{</span></span>
             <span class="line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"Java"</span><span class="t-punc">,</span> <span class="t-str">"Spring"</span><span class="t-punc">,</span> <span class="t-str">"SQL"</span><span class="t-punc">,</span> <span class="t-str">"JS"</span></span>
