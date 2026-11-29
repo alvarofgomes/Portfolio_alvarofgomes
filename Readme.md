@@ -36,7 +36,7 @@ Portfólio desenvolvido para apresentar minha experiência profissional, projeto
 ## Estrutura
 
 ```
-Portfolio_alvaro/
+Portfolio_alvarofgomes/
 ├── .github/workflows/
 │   ├── deploy.yml              # CI: build + deploy no GitHub Pages (push na main)
 │   ├── build-deploy.yml        # workflow reutilizável de build + deploy
@@ -56,7 +56,7 @@ Portfolio_alvaro/
 │   ├── views/              # uma view por seção/rota
 │   ├── components/         # NavBar, cards, fundo animado, footer
 │   ├── composables/        # useLanguage, useCertFilter, useTypingEffect, useNetworkBackground
-│   ├── data/                # projetos, certificados, categorias e textos i18n (tipados)
+│   ├── data/                # projetos, experiências, certificados, categorias e textos i18n (tipados)
 │   ├── types/                # interfaces compartilhadas
 │   ├── utils/                 # helpers (paths de assets e URL dos certificados no CDN)
 │   └── styles/                 # base.css (tokens/reset) + layout.css (compartilhado), agregados em index.css
@@ -75,7 +75,7 @@ Portfolio_alvaro/
 
 **Terminal widget** — bloco de código Java com syntax highlighting feito puramente em HTML/CSS, sem biblioteca de highlight, exibido no hero da home como identidade visual dev-tools.
 
-**Arquitetura data-driven e tipada** — projetos e certificados são arrays tipados em `src/data/`. Para adicionar um projeto, basta inserir um objeto em `src/data/projetos.ts`.
+**Arquitetura data-driven e tipada** — projetos, experiências e certificados são arrays tipados em `src/data/`, com as interfaces em `src/types/models.ts`. Para adicionar um projeto ou uma experiência, basta inserir um objeto em `src/data/projetos.ts` ou `src/data/experiencias.ts` — nenhum template precisa ser tocado. Conteúdo bilíngue usa o tipo genérico `Localized<T>`, então o compilador cobra PT e EN em cada campo novo.
 
 **Certificados vêm de outro repositório** — os PDFs e seus metadados moram em
 [alvarofgomes/Certificados](https://github.com/alvarofgomes/Certificados), não aqui. Ao commitar um
@@ -90,7 +90,7 @@ duplicados aqui.
 
 **Acessibilidade** — suporte a `prefers-reduced-motion` para desativar animações em dispositivos que pedem menos movimento.
 
-**Deploy automático** — todo push na `main` dispara um workflow do GitHub Actions (`.github/workflows/deploy.yml`) que builda o projeto e publica o `dist/` no GitHub Pages, sem passo manual.
+**Deploy automático** — push na `main` dispara um workflow do GitHub Actions (`.github/workflows/deploy.yml`) que builda o projeto e publica o `dist/` no GitHub Pages, sem passo manual. Alterações só em markdown são ignoradas (`paths-ignore`), e o workflow também pode ser disparado à mão pelo `workflow_dispatch`.
 
 ---
 
