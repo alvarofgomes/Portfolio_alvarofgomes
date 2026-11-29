@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { useLanguage } from "@/composables/useLanguage";
 import { asset } from "@/utils/asset";
+import { experiencias } from "@/data/experiencias";
 
-const { t } = useLanguage();
+const { idioma, t } = useLanguage();
 </script>
 
 <template>
@@ -35,14 +36,17 @@ const { t } = useLanguage();
       </aside>
 
       <div class="timeline">
-        <article class="exp-item">
+        <article v-for="exp in experiencias" :key="exp.empresa" class="exp-item">
           <div class="exp-item-top">
-            <div class="exp-company">GW Sistemas</div>
-            <div class="exp-period">{{ t.exp_period }}</div>
+            <div class="exp-company">
+              {{ exp.empresa }}
+              <span v-if="exp.atual" class="badge-live">{{ t.exp_now }}</span>
+            </div>
+            <div class="exp-period">{{ exp.periodo[idioma] }}</div>
           </div>
-          <div class="exp-jobrole">{{ t.exp_role }}</div>
+          <div class="exp-jobrole">{{ exp.cargo[idioma] }}</div>
           <ul>
-            <li v-for="bullet in t.exp_bullets" :key="bullet">{{ bullet }}</li>
+            <li v-for="bullet in exp.bullets[idioma]" :key="bullet">{{ bullet }}</li>
           </ul>
         </article>
       </div>
@@ -143,6 +147,16 @@ const { t } = useLanguage();
   display: flex;
   align-items: center;
   gap: 10px;
+}
+.exp-company .badge-live {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  background: rgba(52, 211, 153, 0.08);
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.04em;
 }
 .exp-period {
   font-family: var(--font-mono);

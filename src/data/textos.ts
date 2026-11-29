@@ -20,6 +20,7 @@ export interface Textos {
   exp_loc: string;
   exp_profile_role: string;
   cv_btn: string;
+  exp_now: string;
   certs_kicker: string;
   certs_title: string;
   certs_sub: string;
@@ -27,9 +28,6 @@ export interface Textos {
   open_pdf: string;
   empty: string;
   typing_roles: string[];
-  exp_role: string;
-  exp_period: string;
-  exp_bullets: string[];
 }
 
 export const textos: Record<"pt" | "en", Textos> = {
@@ -40,7 +38,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     nav_certs: "certificados",
     hero_hello: "olá, eu sou",
     hero_desc:
-      "Desenvolvedor back-end apaixonado por Java e pela criação de códigos que proporcionem interações confortáveis aos usuários. Com experiência em sistemas de logística, APIs REST e bancos de dados relacionais.",
+      "Desenvolvedor back-end apaixonado por Java e pela criação de códigos que proporcionem interações confortáveis aos usuários. Com passagem por sistemas de transporte (TMS), atualmente desenvolvendo soluções de gestão em saúde.",
     hero_cv: "Ver Currículo",
     hero_projects: "Ver Projetos",
     avail: "Aberto a conexões",
@@ -57,6 +55,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     exp_loc: "Recife, PE — Brasil",
     exp_profile_role: "Desenvolvedor Full Stack",
     cv_btn: "Visualizar Currículo",
+    exp_now: "ATUAL",
     certs_kicker: "// aprendizado contínuo",
     certs_title: "Certificados",
     certs_sub: "Cursos, bootcamps e formações que concluí ao longo da jornada.",
@@ -68,16 +67,6 @@ export const textos: Record<"pt" | "en", Textos> = {
       "Entusiasta de Java",
       "Estudante de Spring Boot",
       "Desenvolvedor Full Stack"
-    ],
-    exp_role: "Desenvolvedor Full Stack",
-    exp_period: "11/2025 — 09/2026",
-    exp_bullets: [
-      "Desenvolvimento e manutenção de sistemas de logística com Java 8 e JSP",
-      "Criação e otimização de relatórios SQL com consultas complexas em PostgreSQL",
-      "Implementação de funcionalidades front-end com JavaScript, integrando interfaces JSP ao back-end",
-      "Refinamentos técnicos de demandas para a equipe de desenvolvimento",
-      "Identificação e correção de bugs e levantamento de requisitos com stakeholders",
-      "Versionamento de código com Git/GitHub em ambiente de equipe"
     ]
   },
   en: {
@@ -87,7 +76,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     nav_certs: "certificates",
     hero_hello: "hi, I'm",
     hero_desc:
-      "Back-end developer passionate about Java and writing code that gives users comfortable, reliable interactions. Experienced with logistics systems, REST APIs and relational databases.",
+      "Back-end developer passionate about Java and writing code that gives users comfortable, reliable interactions. With a background in transportation management systems (TMS), currently building healthcare management software.",
     hero_cv: "View Resume",
     hero_projects: "View Projects",
     avail: "Open to connections",
@@ -104,6 +93,7 @@ export const textos: Record<"pt" | "en", Textos> = {
     exp_loc: "Recife, PE — Brazil",
     exp_profile_role: "Full Stack Developer",
     cv_btn: "View Resume",
+    exp_now: "CURRENT",
     certs_kicker: "// continuous learning",
     certs_title: "Certificates",
     certs_sub: "Courses, bootcamps and trainings I've completed along the way.",
@@ -115,16 +105,6 @@ export const textos: Record<"pt" | "en", Textos> = {
       "Java Enthusiast",
       "Spring Boot Learner",
       "Full Stack Developer"
-    ],
-    exp_role: "Full Stack Developer",
-    exp_period: "11/2025 — 09/2026",
-    exp_bullets: [
-      "Development and maintenance of logistics systems using Java 8 and JSP",
-      "Creation and optimization of complex SQL reports in PostgreSQL",
-      "Front-end development with JavaScript, integrating JSP interfaces with the Java back-end",
-      "Technical refinements of demands for the development team",
-      "Bug identification and fixing, and requirements gathering with stakeholders",
-      "Code versioning with Git/GitHub in a team environment"
     ]
   }
 };
