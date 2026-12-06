@@ -2,6 +2,17 @@ import type { Project } from "@/types/models";
 
 export const projetos: Project[] = [
   {
+    id: "CLINICA-API",
+    path: "~/spring/clinica-api",
+    name: { pt: "Clínica API", en: "Clinic API" },
+    desc: {
+      pt: "API REST em Spring Boot para agendamento de consultas, com as regras de negócio validadas de verdade: bloqueio de conflito de horário, recusa de agendamento no passado e cancelamento que preserva o histórico. Arquitetura em camadas com DTOs separados para request e response, exceções próprias e tratador global de erros, documentada com Swagger. É o projeto mais coberto por testes que tenho — unitários com JUnit 5 e Mockito, e de integração com MockMvc rodando em H2.",
+      en: "Spring Boot REST API for appointment scheduling, with business rules actually enforced: time-conflict blocking, rejection of past-dated appointments and cancellation that preserves history. Layered architecture with separate request and response DTOs, custom exceptions and a global error handler, documented with Swagger. It's my most thoroughly tested project — unit tests with JUnit 5 and Mockito, and integration tests with MockMvc running on H2."
+    },
+    tags: ["Java", "Spring Boot", "PostgreSQL", "JUnit", "Docker"],
+    links: [{ type: "repo", url: "https://github.com/alvarofgomes/clinica-api" }]
+  },
+  {
     id: "DS-LIST",
     path: "~/spring/dslist",
     name: { pt: "DS List", en: "DS List" },
